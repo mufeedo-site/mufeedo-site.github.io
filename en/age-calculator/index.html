@@ -1,0 +1,147 @@
+<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Age Calculator | Mufeedo</title><meta name="description" content="Free age calculator: enter a birth date and get your exact age in years, months and days, plus days until your next birthday. No sign-up.">
+<link rel="canonical" href="https://mufeedo-site.github.io/en/age-calculator/"><link rel="alternate" hreflang="ar" href="https://mufeedo-site.github.io/age-calculator/"><link rel="alternate" hreflang="en" href="https://mufeedo-site.github.io/en/age-calculator/"><link rel="alternate" hreflang="x-default" href="https://mufeedo-site.github.io/age-calculator/"><link rel="icon" href="../../assets/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="../../assets/mark.svg"><link rel="apple-touch-icon" href="../../assets/icon-180.png"><meta name="theme-color" content="#0f766e"><meta name="p:domain_verify" content="31b7b35192c0634b2e22b5ac2c5de2f2">
+<meta property="og:title" content="Age Calculator | Mufeedo"><meta property="og:description" content="Free age calculator: enter a birth date and get your exact age in years, months and days, plus days until your next birthday. No sign-up."><meta property="og:type" content="website"><meta property="og:locale" content="en_US">
+<link rel="stylesheet" href="../../assets/style.css?v=edc47008">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Age Calculator", "description": "Free age calculator: enter a birth date and get your exact age in years, months and days, plus days until your next birthday. No sign-up.", "url": "https://mufeedo-site.github.io/en/age-calculator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is age calculated?", "acceptedAnswer": {"@type": "Answer", "text": "The birth date is subtracted from the chosen date: years first, then months, then days."}}, {"@type": "Question", "name": "Can I calculate someone else's age?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Enter their birth date. No data is stored."}}, {"@type": "Question", "name": "Why are the hours an estimate?", "acceptedAnswer": {"@type": "Answer", "text": "The tool counts whole days because the time of birth is not known."}}]}</script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="6be9eb69-af01-4c90-8f20-a477eedb8b2f"></script></head><body>
+<header class="top"><div class="wrap bar"><a class="brand" href="../../en/"><img class="logo" src="../../assets/mark.svg" alt="" width="32" height="32">Mufeedo</a>
+<nav><a href="../../en/"><svg aria-hidden="true" focusable="false" class="i "
+  class="lucide lucide-layout-grid"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="7" height="7" x="3" y="3" rx="1" />
+  <rect width="7" height="7" x="14" y="3" rx="1" />
+  <rect width="7" height="7" x="14" y="14" rx="1" />
+  <rect width="7" height="7" x="3" y="14" rx="1" />
+</svg><span>All tools</span></a><a href="../../"><svg aria-hidden="true" focusable="false" class="i "
+  class="lucide lucide-info"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <path d="M12 16v-4" />
+  <path d="M12 8h.01" />
+</svg><span>عربي</span></a></nav></div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="../">Home</a> › Age Calculator</nav>
+<div class="th"><span class="ic big c-date"><svg aria-hidden="true" focusable="false" class="i "
+  class="lucide lucide-cake"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8" />
+  <path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1" />
+  <path d="M2 21h20" />
+  <path d="M7 8v3" />
+  <path d="M12 8v3" />
+  <path d="M17 8v3" />
+  <path d="M7 4h.01" />
+  <path d="M12 4h.01" />
+  <path d="M17 4h.01" />
+</svg></span><h1>Age Calculator</h1></div><p class="lead">Enter a birth date to get an exact age and the days left until the next birthday.</p>
+<section class="card tool" id="tool"><div class="row"><div><label>Birth date</label><input type="date" id="bd"></div><div><label>Calculate age on</label><input type="date" id="asof"></div></div><button id="go">Calculate</button><div id="out" class="res" hidden></div></section>
+<section class="content"><h2>How to use the Age Calculator</h2><ol><li>Pick the birth date.</li><li>Leave "Calculate age on" as today, or change it to see the age on another day.</li><li>Press Calculate.</li></ol><h2>Good to know</h2><p>The tool uses the Gregorian calendar. It subtracts years, then months, then days, and it accounts for months with different lengths.</p><p>The "Calculate age on" field is useful for a specific date, such as a school enrollment cutoff or a job application date.</p><p>Nothing you enter is stored or sent anywhere.</p><h2>Questions</h2><details><summary>How is age calculated?</summary><p>The birth date is subtracted from the chosen date: years first, then months, then days.</p></details><details><summary>Can I calculate someone else's age?</summary><p>Yes. Enter their birth date. No data is stored.</p></details><details><summary>Why are the hours an estimate?</summary><p>The tool counts whole days because the time of birth is not known.</p></details></section>
+<section><h2>More tools</h2><div class="grid"><a class="tile" href="../percentage-calculator/"><span class="ic c-calc"><svg aria-hidden="true" focusable="false" class="i "
+  class="lucide lucide-percent"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <line x1="19" x2="5" y1="5" y2="19" />
+  <circle cx="6.5" cy="6.5" r="2.5" />
+  <circle cx="17.5" cy="17.5" r="2.5" />
+</svg></span><b>Percentage Calculator</b><small>Percent of a number, change, discount and increase</small></a><a class="tile" href="../bmi-calculator/"><span class="ic c-calc"><svg aria-hidden="true" focusable="false" class="i "
+  class="lucide lucide-scale"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3v18" />
+  <path d="m19 8 3 8a5 5 0 0 1-6 0zV7" />
+  <path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1" />
+  <path d="m5 8 3 8a5 5 0 0 1-6 0zV7" />
+  <path d="M7 21h10" />
+</svg></span><b>BMI Calculator</b><small>Body mass index and a healthy weight range</small></a><a class="tile" href="../qr-code-generator/"><span class="ic c-misc"><svg aria-hidden="true" focusable="false" class="i "
+  class="lucide lucide-qr-code"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="5" height="5" x="3" y="3" rx="1" />
+  <rect width="5" height="5" x="16" y="3" rx="1" />
+  <rect width="5" height="5" x="3" y="16" rx="1" />
+  <path d="M21 16h-3a2 2 0 0 0-2 2v3" />
+  <path d="M21 21v.01" />
+  <path d="M12 7v3a2 2 0 0 1-2 2H7" />
+  <path d="M3 12h.01" />
+  <path d="M12 3h.01" />
+  <path d="M12 16v.01" />
+  <path d="M16 12h1" />
+  <path d="M21 12v.01" />
+  <path d="M12 21v-1" />
+</svg></span><b>QR Code Generator</b><small>Make a QR code for a link or text and download a PNG</small></a><a class="tile" href="../password-generator/"><span class="ic c-misc"><svg aria-hidden="true" focusable="false" class="i "
+  class="lucide lucide-key-round"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" />
+  <circle cx="16.5" cy="7.5" r=".5" fill="currentColor" />
+</svg></span><b>Password Generator</b><small>Strong random passwords, made on your device</small></a></div></section></main>
+<footer><div class="wrap"><p>Mufeedo: free tools that run in your browser. The files and text you enter are not sent to any server.</p>
+<p><a href="../../privacy/">Privacy (Arabic)</a> · <a href="../../contact/">Contact (Arabic)</a></p></div></footer>
+<script src="../../assets/common.js"></script><script>var n=new Date();$('asof').valueAsDate=new Date(n.getFullYear(),n.getMonth(),n.getDate(),12);var wd=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+$('go').onclick=function(){var b=$('bd').value,a=$('asof').value,o=$('out');o.hidden=false;if(!b||!a){o.textContent='Enter both dates.';return}
+var B=new Date(b+'T12:00:00'),A=new Date(a+'T12:00:00');if(B>A){o.textContent='The birth date must be before the other date.';return}
+var y=A.getFullYear()-B.getFullYear(),m=A.getMonth()-B.getMonth(),d=A.getDate()-B.getDate();if(d<0){m--;d+=new Date(A.getFullYear(),A.getMonth(),0).getDate()}if(m<0){y--;m+=12}
+var days=Math.round((A-B)/864e5);var nb=new Date(A.getFullYear(),B.getMonth(),B.getDate(),12);if(nb<=A)nb=new Date(A.getFullYear()+1,B.getMonth(),B.getDate(),12);var left=Math.round((nb-A)/864e5);
+o.innerHTML='<div class="big">'+y+' years, '+m+' months, '+d+' days</div>'+kv([['Total days',fmt(days,0)],['Total weeks',fmt(Math.floor(days/7),0)],['Total months',fmt(y*12+m,0)],['Total hours',fmt(days*24,0)],['Next birthday in',left+' days ('+wd[nb.getDay()]+')'],['Born on a',wd[B.getDay()]]])};</script></body></html>

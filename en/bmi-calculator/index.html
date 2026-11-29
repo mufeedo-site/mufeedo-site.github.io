@@ -1,0 +1,143 @@
+<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BMI Calculator | Mufeedo</title><meta name="description" content="Free BMI calculator: enter weight in kg and height in cm to get your body mass index, the category and a healthy weight range for your height.">
+<link rel="canonical" href="https://mufeedo-site.github.io/en/bmi-calculator/"><link rel="alternate" hreflang="ar" href="https://mufeedo-site.github.io/bmi-calculator/"><link rel="alternate" hreflang="en" href="https://mufeedo-site.github.io/en/bmi-calculator/"><link rel="alternate" hreflang="x-default" href="https://mufeedo-site.github.io/bmi-calculator/"><link rel="icon" href="../../assets/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="../../assets/mark.svg"><link rel="apple-touch-icon" href="../../assets/icon-180.png"><meta name="theme-color" content="#0f766e"><meta name="p:domain_verify" content="31b7b35192c0634b2e22b5ac2c5de2f2">
+<meta property="og:title" content="BMI Calculator | Mufeedo"><meta property="og:description" content="Free BMI calculator: enter weight in kg and height in cm to get your body mass index, the category and a healthy weight range for your height."><meta property="og:type" content="website"><meta property="og:locale" content="en_US">
+<link rel="stylesheet" href="../../assets/style.css?v=edc47008">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "BMI Calculator", "description": "Free BMI calculator: enter weight in kg and height in cm to get your body mass index, the category and a healthy weight range for your height.", "url": "https://mufeedo-site.github.io/en/bmi-calculator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is BMI accurate?", "acceptedAnswer": {"@type": "Answer", "text": "It is a quick general guide. It does not measure body fat or muscle."}}, {"@type": "Question", "name": "What is an ideal weight?", "acceptedAnswer": {"@type": "Answer", "text": "The tool shows the healthy range for your height, which is more useful than a single number."}}, {"@type": "Question", "name": "Is it suitable for children?", "acceptedAnswer": {"@type": "Answer", "text": "No. Children have their own growth charts."}}]}</script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="6be9eb69-af01-4c90-8f20-a477eedb8b2f"></script></head><body>
+<header class="top"><div class="wrap bar"><a class="brand" href="../../en/"><img class="logo" src="../../assets/mark.svg" alt="" width="32" height="32">Mufeedo</a>
+<nav><a href="../../en/"><svg aria-hidden="true" focusable="false" class="i "
+  class="lucide lucide-layout-grid"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="7" height="7" x="3" y="3" rx="1" />
+  <rect width="7" height="7" x="14" y="3" rx="1" />
+  <rect width="7" height="7" x="14" y="14" rx="1" />
+  <rect width="7" height="7" x="3" y="14" rx="1" />
+</svg><span>All tools</span></a><a href="../../"><svg aria-hidden="true" focusable="false" class="i "
+  class="lucide lucide-info"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <path d="M12 16v-4" />
+  <path d="M12 8h.01" />
+</svg><span>عربي</span></a></nav></div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="../">Home</a> › BMI Calculator</nav>
+<div class="th"><span class="ic big c-calc"><svg aria-hidden="true" focusable="false" class="i "
+  class="lucide lucide-scale"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3v18" />
+  <path d="m19 8 3 8a5 5 0 0 1-6 0zV7" />
+  <path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1" />
+  <path d="m5 8 3 8a5 5 0 0 1-6 0zV7" />
+  <path d="M7 21h10" />
+</svg></span><h1>BMI Calculator</h1></div><p class="lead">Enter your weight and height to see your body mass index.</p>
+<section class="card tool" id="tool"><div class="row"><div><label>Weight (kg)</label><input id="w" type="number" inputmode="decimal"></div><div><label>Height (cm)</label><input id="h" type="number" inputmode="decimal"></div></div><button id="go">Calculate</button><div class="res" id="o" hidden></div></section>
+<section class="content"><h2>How to use the BMI Calculator</h2><ol><li>Enter your weight in kilograms.</li><li>Enter your height in centimeters.</li><li>Press Calculate and read the category.</li></ol><h2>Good to know</h2><p>BMI = weight (kg) / height (m) squared. The World Health Organization categories for adults are: under 18.5 underweight, 18.5 to 24.9 normal, 25 to 29.9 overweight, 30 and above obesity.</p><p>BMI does not tell muscle from fat, so athletes can score high while being healthy. It is not suited to children or pregnant women.</p><p>For a medical assessment, ask a doctor.</p><h2>Questions</h2><details><summary>Is BMI accurate?</summary><p>It is a quick general guide. It does not measure body fat or muscle.</p></details><details><summary>What is an ideal weight?</summary><p>The tool shows the healthy range for your height, which is more useful than a single number.</p></details><details><summary>Is it suitable for children?</summary><p>No. Children have their own growth charts.</p></details></section>
+<section><h2>More tools</h2><div class="grid"><a class="tile" href="../age-calculator/"><span class="ic c-date"><svg aria-hidden="true" focusable="false" class="i "
+  class="lucide lucide-cake"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8" />
+  <path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1" />
+  <path d="M2 21h20" />
+  <path d="M7 8v3" />
+  <path d="M12 8v3" />
+  <path d="M17 8v3" />
+  <path d="M7 4h.01" />
+  <path d="M12 4h.01" />
+  <path d="M17 4h.01" />
+</svg></span><b>Age Calculator</b><small>Exact age in years, months and days</small></a><a class="tile" href="../percentage-calculator/"><span class="ic c-calc"><svg aria-hidden="true" focusable="false" class="i "
+  class="lucide lucide-percent"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <line x1="19" x2="5" y1="5" y2="19" />
+  <circle cx="6.5" cy="6.5" r="2.5" />
+  <circle cx="17.5" cy="17.5" r="2.5" />
+</svg></span><b>Percentage Calculator</b><small>Percent of a number, change, discount and increase</small></a><a class="tile" href="../qr-code-generator/"><span class="ic c-misc"><svg aria-hidden="true" focusable="false" class="i "
+  class="lucide lucide-qr-code"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="5" height="5" x="3" y="3" rx="1" />
+  <rect width="5" height="5" x="16" y="3" rx="1" />
+  <rect width="5" height="5" x="3" y="16" rx="1" />
+  <path d="M21 16h-3a2 2 0 0 0-2 2v3" />
+  <path d="M21 21v.01" />
+  <path d="M12 7v3a2 2 0 0 1-2 2H7" />
+  <path d="M3 12h.01" />
+  <path d="M12 3h.01" />
+  <path d="M12 16v.01" />
+  <path d="M16 12h1" />
+  <path d="M21 12v.01" />
+  <path d="M12 21v-1" />
+</svg></span><b>QR Code Generator</b><small>Make a QR code for a link or text and download a PNG</small></a><a class="tile" href="../password-generator/"><span class="ic c-misc"><svg aria-hidden="true" focusable="false" class="i "
+  class="lucide lucide-key-round"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" />
+  <circle cx="16.5" cy="7.5" r=".5" fill="currentColor" />
+</svg></span><b>Password Generator</b><small>Strong random passwords, made on your device</small></a></div></section></main>
+<footer><div class="wrap"><p>Mufeedo: free tools that run in your browser. The files and text you enter are not sent to any server.</p>
+<p><a href="../../privacy/">Privacy (Arabic)</a> · <a href="../../contact/">Contact (Arabic)</a></p></div></footer>
+<script src="../../assets/common.js"></script><script>$('go').onclick=function(){var w=+$('w').value,h=+$('h').value/100,o=$('o');o.hidden=false;if(!(w>0&&h>0.5&&h<2.6)){o.textContent='Enter a valid weight and height.';return}var b=w/(h*h),c=b<18.5?'Underweight':b<25?'Normal weight':b<30?'Overweight':'Obesity';
+o.innerHTML='<div class="big">'+b.toFixed(1)+' ('+c+')</div>'+kv([['Healthy range for your height',fmt(18.5*h*h,1)+' to '+fmt(24.9*h*h,1)+' kg']])+'<p class="muted">This is a general guide and does not replace a doctor\'s advice.</p>'};</script></body></html>

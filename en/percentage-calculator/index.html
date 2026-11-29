@@ -1,0 +1,150 @@
+<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Percentage Calculator | Mufeedo</title><meta name="description" content="Free percentage calculator: percent of a number, what percent one number is of another, percent change, and price after a discount or increase.">
+<link rel="canonical" href="https://mufeedo-site.github.io/en/percentage-calculator/"><link rel="alternate" hreflang="ar" href="https://mufeedo-site.github.io/percentage-calculator/"><link rel="alternate" hreflang="en" href="https://mufeedo-site.github.io/en/percentage-calculator/"><link rel="alternate" hreflang="x-default" href="https://mufeedo-site.github.io/percentage-calculator/"><link rel="icon" href="../../assets/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="../../assets/mark.svg"><link rel="apple-touch-icon" href="../../assets/icon-180.png"><meta name="theme-color" content="#0f766e"><meta name="p:domain_verify" content="31b7b35192c0634b2e22b5ac2c5de2f2">
+<meta property="og:title" content="Percentage Calculator | Mufeedo"><meta property="og:description" content="Free percentage calculator: percent of a number, what percent one number is of another, percent change, and price after a discount or increase."><meta property="og:type" content="website"><meta property="og:locale" content="en_US">
+<link rel="stylesheet" href="../../assets/style.css?v=edc47008">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Percentage Calculator", "description": "Free percentage calculator: percent of a number, what percent one number is of another, percent change, and price after a discount or increase.", "url": "https://mufeedo-site.github.io/en/percentage-calculator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate a discount?", "acceptedAnswer": {"@type": "Answer", "text": "Price x (1 - percent / 100). A 20% discount on 500 gives 400."}}, {"@type": "Question", "name": "Is percent change measured from the old or new value?", "acceptedAnswer": {"@type": "Answer", "text": "From the old value."}}, {"@type": "Question", "name": "Does it work with decimals?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, for example 12.5."}}]}</script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="6be9eb69-af01-4c90-8f20-a477eedb8b2f"></script></head><body>
+<header class="top"><div class="wrap bar"><a class="brand" href="../../en/"><img class="logo" src="../../assets/mark.svg" alt="" width="32" height="32">Mufeedo</a>
+<nav><a href="../../en/"><svg aria-hidden="true" focusable="false" class="i "
+  class="lucide lucide-layout-grid"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="7" height="7" x="3" y="3" rx="1" />
+  <rect width="7" height="7" x="14" y="3" rx="1" />
+  <rect width="7" height="7" x="14" y="14" rx="1" />
+  <rect width="7" height="7" x="3" y="14" rx="1" />
+</svg><span>All tools</span></a><a href="../../"><svg aria-hidden="true" focusable="false" class="i "
+  class="lucide lucide-info"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <path d="M12 16v-4" />
+  <path d="M12 8h.01" />
+</svg><span>عربي</span></a></nav></div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="../">Home</a> › Percentage Calculator</nav>
+<div class="th"><span class="ic big c-calc"><svg aria-hidden="true" focusable="false" class="i "
+  class="lucide lucide-percent"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <line x1="19" x2="5" y1="5" y2="19" />
+  <circle cx="6.5" cy="6.5" r="2.5" />
+  <circle cx="17.5" cy="17.5" r="2.5" />
+</svg></span><h1>Percentage Calculator</h1></div><p class="lead">Four percentage calculations in one place.</p>
+<section class="card tool" id="tool"><div class="card" style="margin:0 0 12px"><b>1) What is X% of Y?</b><div class="row"><input id="a1" type="number" placeholder="Percent %"><input id="b1" type="number" placeholder="Number"></div><div id="r1" class="res" hidden></div></div>
+<div class="card" style="margin:0 0 12px"><b>2) X is what % of Y?</b><div class="row"><input id="a2" type="number" placeholder="X"><input id="b2" type="number" placeholder="Y"></div><div id="r2" class="res" hidden></div></div>
+<div class="card" style="margin:0 0 12px"><b>3) Percent change between two numbers</b><div class="row"><input id="a3" type="number" placeholder="Old value"><input id="b3" type="number" placeholder="New value"></div><div id="r3" class="res" hidden></div></div>
+<div class="card" style="margin:0"><b>4) Price after a discount or increase</b><div class="row"><input id="a4" type="number" placeholder="Price"><input id="b4" type="number" placeholder="Percent %"></div><div id="r4" class="res" hidden></div></div></section>
+<section class="content"><h2>How to use the Percentage Calculator</h2><ol><li>Pick the calculation that fits your question.</li><li>Enter the two numbers. The result shows right away.</li><li>In the fourth box you see the price after the discount and after the increase together.</li></ol><h2>Good to know</h2><p>A percent means "out of one hundred". 15% of 200 is 15 / 100 x 200 = 30.</p><p>Percent change = (new - old) / old x 100. A negative result means a decrease.</p><p>Two discounts in a row do not add up. A 20% discount followed by 10% takes the price to 72% of the original, so the real discount is 28%.</p><h2>Questions</h2><details><summary>How do I calculate a discount?</summary><p>Price x (1 - percent / 100). A 20% discount on 500 gives 400.</p></details><details><summary>Is percent change measured from the old or new value?</summary><p>From the old value.</p></details><details><summary>Does it work with decimals?</summary><p>Yes, for example 12.5.</p></details></section>
+<section><h2>More tools</h2><div class="grid"><a class="tile" href="../age-calculator/"><span class="ic c-date"><svg aria-hidden="true" focusable="false" class="i "
+  class="lucide lucide-cake"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8" />
+  <path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1" />
+  <path d="M2 21h20" />
+  <path d="M7 8v3" />
+  <path d="M12 8v3" />
+  <path d="M17 8v3" />
+  <path d="M7 4h.01" />
+  <path d="M12 4h.01" />
+  <path d="M17 4h.01" />
+</svg></span><b>Age Calculator</b><small>Exact age in years, months and days</small></a><a class="tile" href="../bmi-calculator/"><span class="ic c-calc"><svg aria-hidden="true" focusable="false" class="i "
+  class="lucide lucide-scale"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3v18" />
+  <path d="m19 8 3 8a5 5 0 0 1-6 0zV7" />
+  <path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1" />
+  <path d="m5 8 3 8a5 5 0 0 1-6 0zV7" />
+  <path d="M7 21h10" />
+</svg></span><b>BMI Calculator</b><small>Body mass index and a healthy weight range</small></a><a class="tile" href="../qr-code-generator/"><span class="ic c-misc"><svg aria-hidden="true" focusable="false" class="i "
+  class="lucide lucide-qr-code"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="5" height="5" x="3" y="3" rx="1" />
+  <rect width="5" height="5" x="16" y="3" rx="1" />
+  <rect width="5" height="5" x="3" y="16" rx="1" />
+  <path d="M21 16h-3a2 2 0 0 0-2 2v3" />
+  <path d="M21 21v.01" />
+  <path d="M12 7v3a2 2 0 0 1-2 2H7" />
+  <path d="M3 12h.01" />
+  <path d="M12 3h.01" />
+  <path d="M12 16v.01" />
+  <path d="M16 12h1" />
+  <path d="M21 12v.01" />
+  <path d="M12 21v-1" />
+</svg></span><b>QR Code Generator</b><small>Make a QR code for a link or text and download a PNG</small></a><a class="tile" href="../password-generator/"><span class="ic c-misc"><svg aria-hidden="true" focusable="false" class="i "
+  class="lucide lucide-key-round"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" />
+  <circle cx="16.5" cy="7.5" r=".5" fill="currentColor" />
+</svg></span><b>Password Generator</b><small>Strong random passwords, made on your device</small></a></div></section></main>
+<footer><div class="wrap"><p>Mufeedo: free tools that run in your browser. The files and text you enter are not sent to any server.</p>
+<p><a href="../../privacy/">Privacy (Arabic)</a> · <a href="../../contact/">Contact (Arabic)</a></p></div></footer>
+<script src="../../assets/common.js"></script><script>function g(i){return parseFloat($(i).value)}function show(id,h){var r=$(id);r.hidden=h==null;if(h!=null)r.innerHTML=h}
+function run(){var a=g('a1'),b=g('b1');show('r1',isNaN(a)||isNaN(b)?null:'<div class="big">'+fmt(a*b/100)+'</div>');
+a=g('a2');b=g('b2');show('r2',isNaN(a)||isNaN(b)||b==0?null:'<div class="big">'+fmt(a/b*100)+'%</div>');
+a=g('a3');b=g('b3');if(isNaN(a)||isNaN(b)||a==0)show('r3',null);else{var c=(b-a)/Math.abs(a)*100;show('r3','<div class="big">'+(c>=0?'Increase ':'Decrease ')+fmt(Math.abs(c))+'%</div>')}
+a=g('a4');b=g('b4');show('r4',isNaN(a)||isNaN(b)?null:kv([['After discount',fmt(a*(1-b/100))],['After increase',fmt(a*(1+b/100))],['Percent amount',fmt(a*b/100)]]))}
+document.querySelectorAll('input').forEach(function(i){i.addEventListener('input',run)});</script></body></html>
