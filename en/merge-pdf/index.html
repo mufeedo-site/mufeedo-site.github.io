@@ -134,7 +134,7 @@
   <path d="m20 17-1.296-1.296a2.41 2.41 0 0 0-3.408 0L9 22" />
 </svg></span><b>Images to PDF</b><small>Combine several images into one PDF</small></a></div></section></main>
 <footer><div class="wrap"><p>Mufeedo: free tools that run in your browser. The files and text you enter are not sent to any server.</p>
-<p><a href="../../privacy/">Privacy (Arabic)</a> · <a href="../../contact/">Contact (Arabic)</a></p></div></footer>
+<p><a href="../../privacy/">Privacy (Arabic)</a> · <a href="../../contact/">Contact (Arabic)</a> · <a href="https://t.me/mofido0" rel="noopener">Telegram channel</a></p></div></footer>
 <script src="../../assets/common.js"></script><script src="../../assets/pdf-lib.min.js"></script><script>var files=[];function render(){var ul=$('ls');ul.innerHTML='';files.forEach(function(f,i){var li=document.createElement('li');li.innerHTML='<span>'+(i+1)+'. '+f.name+' ('+fmtBytes(f.size)+')</span>';[['▲',-1],['▼',1],['✕',0]].forEach(function(a){var b=document.createElement('button');b.className='alt';b.textContent=a[0];b.onclick=function(){if(a[1]==0)files.splice(i,1);else{var j=i+a[1];if(j<0||j>=files.length)return;var t=files[i];files[i]=files[j];files[j]=t}render()};li.appendChild(b)});ul.appendChild(li)});$('go').disabled=files.length<2}
 $('f').onchange=function(){Array.prototype.forEach.call(this.files,function(f){files.push(f)});this.value='';render()};
 $('go').onclick=async function(){$('st').textContent='Merging...';try{var out=await PDFLib.PDFDocument.create(),pages=0;for(var f of files){var src=await PDFLib.PDFDocument.load(await f.arrayBuffer());var cp=await out.copyPages(src,src.getPageIndices());cp.forEach(function(p){out.addPage(p);pages++})}

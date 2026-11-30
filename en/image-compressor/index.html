@@ -134,7 +134,7 @@
   <path d="m20 17-1.296-1.296a2.41 2.41 0 0 0-3.408 0L9 22" />
 </svg></span><b>Images to PDF</b><small>Combine several images into one PDF</small></a></div></section></main>
 <footer><div class="wrap"><p>Mufeedo: free tools that run in your browser. The files and text you enter are not sent to any server.</p>
-<p><a href="../../privacy/">Privacy (Arabic)</a> · <a href="../../contact/">Contact (Arabic)</a></p></div></footer>
+<p><a href="../../privacy/">Privacy (Arabic)</a> · <a href="../../contact/">Contact (Arabic)</a> · <a href="https://t.me/mofido0" rel="noopener">Telegram channel</a></p></div></footer>
 <script src="../../assets/common.js"></script><script>var items=[];
 function proc(file){return new Promise(function(res){var img=new Image(),u=URL.createObjectURL(file);img.onload=function(){var mw=+$('mw').value,w=img.naturalWidth,h=img.naturalHeight;if(mw>0&&w>mw){h=Math.round(h*mw/w);w=mw}var c=document.createElement('canvas');c.width=w;c.height=h;var x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,w,h);x.drawImage(img,0,0,w,h);var t=$('fmt').value;c.toBlob(function(b){URL.revokeObjectURL(u);res(b)},t,+$('q').value/100)};img.onerror=function(){res(null)};img.src=u})}
 function render(){var ul=$('ls');ul.innerHTML='';items.forEach(function(it,i){var li=document.createElement('li');var ext=$('fmt').value=='image/webp'?'webp':'jpg';var nm=it.file.name.replace(/\.[^.]+$/,'')+'-compressed.'+ext;

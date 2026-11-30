@@ -149,7 +149,7 @@
   <path d="M17 4h.01" />
 </svg></span><b>حاسبة العمر</b><small>احسب عمرك بالسنين والشهور والأيام</small></a></div></section></main>
 <footer><div class="wrap"><p>مفيدو: أدوات مجانية بالعربي تشتغل في متصفحك. الملفات والنصوص اللي بتدخلها ما بتتبعتش لأي سيرفر.</p>
-<p><a href="../about/">عن الموقع</a> · <a href="../privacy/">سياسة الخصوصية</a> · <a href="../terms/">الشروط</a> · <a href="../contact/">تواصل معنا</a></p></div></footer>
+<p><a href="../about/">عن الموقع</a> · <a href="../privacy/">سياسة الخصوصية</a> · <a href="../terms/">الشروط</a> · <a href="../contact/">تواصل معنا</a> · <a href="../stock-images/">صور مرخّصة</a> · <a href="https://t.me/mofido0" rel="noopener">قناتنا على تليجرام</a></p></div></footer>
 <script src="../assets/common.js"></script><script>var items=[];
 function proc(file){return new Promise(function(res){var img=new Image(),u=URL.createObjectURL(file);img.onload=function(){var mw=+$('mw').value,w=img.naturalWidth,h=img.naturalHeight;if(mw>0&&w>mw){h=Math.round(h*mw/w);w=mw}var c=document.createElement('canvas');c.width=w;c.height=h;var x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,w,h);x.drawImage(img,0,0,w,h);var t=$('fmt').value;c.toBlob(function(b){URL.revokeObjectURL(u);res(b)},t,+$('q').value/100)};img.onerror=function(){res(null)};img.src=u})}
 function render(){var ul=$('ls');ul.innerHTML='';items.forEach(function(it,i){var li=document.createElement('li');var ext=$('fmt').value=='image/webp'?'webp':'jpg';var nm=it.file.name.replace(/\.[^.]+$/,'')+'-compressed.'+ext;

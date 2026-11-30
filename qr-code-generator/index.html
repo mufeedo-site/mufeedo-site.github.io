@@ -160,7 +160,7 @@
   <path d="M17 17h.01" />
 </svg></span><b>حساب الفرق بين تاريخين</b><small>عدد الأيام بين تاريخين وإضافة أيام لتاريخ</small></a></div></section></main>
 <footer><div class="wrap"><p>مفيدو: أدوات مجانية بالعربي تشتغل في متصفحك. الملفات والنصوص اللي بتدخلها ما بتتبعتش لأي سيرفر.</p>
-<p><a href="../about/">عن الموقع</a> · <a href="../privacy/">سياسة الخصوصية</a> · <a href="../terms/">الشروط</a> · <a href="../contact/">تواصل معنا</a></p></div></footer>
+<p><a href="../about/">عن الموقع</a> · <a href="../privacy/">سياسة الخصوصية</a> · <a href="../terms/">الشروط</a> · <a href="../contact/">تواصل معنا</a> · <a href="../stock-images/">صور مرخّصة</a> · <a href="https://t.me/mofido0" rel="noopener">قناتنا على تليجرام</a></p></div></footer>
 <script src="../assets/common.js"></script><script src="../assets/qrcode.js"></script><script>qrcode.stringToBytes=qrcode.stringToBytesFuncs['UTF-8'];
 function draw(){var v=$('t').value,cv=$('cv'),s=+$('sz').value;cv.width=cv.height=s;var c=cv.getContext('2d');$('err').textContent='';if(!v){c.fillStyle='#fff';c.fillRect(0,0,s,s);return}
 try{var q=qrcode(0,$('ec').value);q.addData(v);q.make();var n=q.getModuleCount(),m=4,cell=Math.floor(s/(n+m*2)),off=Math.floor((s-cell*n)/2);c.fillStyle=$('bg').value;c.fillRect(0,0,s,s);c.fillStyle=$('fg').value;for(var r=0;r<n;r++)for(var k=0;k<n;k++)if(q.isDark(r,k))c.fillRect(off+k*cell,off+r*cell,cell,cell)}catch(e){$('err').textContent='النص طويل زيادة. قصّره أو قلل دقة التصحيح.'}}
