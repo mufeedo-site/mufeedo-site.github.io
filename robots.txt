@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://mufeedo-site.github.io/sitemap.xml
+Sitemap: https://mufeedo-site.github.io/news/sitemap.xml
