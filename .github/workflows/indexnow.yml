@@ -29,7 +29,10 @@ jobs:
             git config user.name "mufeedo-bot"
             git config user.email "actions@users.noreply.github.com"
             git commit -am "chore: sitemap lastmod ${TODAY}"
-            git push
+            # a concurrent push can make this a non-fast-forward; that must never
+            # skip the IndexNow ping below, so the push is best-effort
+            git pull --rebase --quiet origin main || true
+            git push || echo "sitemap commit push skipped (non-fast-forward)"
           fi
 
       - name: Ping IndexNow (Bing, Yandex)
