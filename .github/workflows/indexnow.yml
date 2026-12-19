@@ -18,11 +18,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
 
-      - name: Refresh sitemap lastmod dates
+      - name: Refresh sitemap lastmod for changed pages only
         run: |
           TODAY=$(date -u +%F)
-          sed -i "s|<lastmod>[^<]*</lastmod>|<lastmod>${TODAY}</lastmod>|g" sitemap.xml || true
+          git diff --name-only HEAD~1 HEAD 2>/dev/null | python3 scripts/sitemap_lastmod.py "${TODAY}" || true
           if ! git diff --quiet sitemap.xml; then
             git config user.name "mufeedo-bot"
             git config user.email "actions@users.noreply.github.com"
