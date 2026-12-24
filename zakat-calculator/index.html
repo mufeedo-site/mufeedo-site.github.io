@@ -60,7 +60,8 @@
 <main class="wrap">
 <nav class="crumbs"><a href="../">الرئيسية</a> › <a href="../#calc">حاسبات</a> › حاسبة الزكاة على المال</nav>
 <div class="th"><h1>حاسبة الزكاة على المال</h1></div><p class="lead">اكتب أموالك وديونك، واعرف صافي المال الزكوي ومبلغ الزكاة ٢٫٥٪.</p>
-<section class="card tool" id="tool"><div class="card" style="margin:0 0 12px"><b>أموالك</b><div class="row"><input id="cash" type="number" placeholder="نقود وأرصدة بنكية"><input id="gold" type="number" placeholder="قيمة الذهب"></div><div class="row"><input id="silver" type="number" placeholder="قيمة الفضة"><input id="stocks" type="number" placeholder="أسهم واستثمارات"></div><div class="row"><input id="owed" type="number" placeholder="فلوس لك عند ناس"><input id="debts" type="number" placeholder="ديون عليك"></div></div><div class="card" style="margin:0 0 12px"><b>النصاب (اختياري)</b><div class="row"><input id="goldgram" type="number" placeholder="سعر جرام الذهب اليوم"></div><p class="hint">النصاب = ٨٥ جرام ذهب. لو سيبت الخانة فاضية هنحسب الزكاة ٢٫٥٪ من صافي مالك من غير مقارنة بالنصاب.</p></div><div id="out" class="res" hidden></div></section>
+<p style="margin:0 0 14px;font-size:14px;line-height:1.8;color:#6b6357">الصفحة دي مبنية على النصاب ٨٥ جرام ذهب ونسبة ٢٫٥٪، وهي قواعد معروفة ومتاحة للتحقق. آخر تحديث: ٢٥ ديسمبر ٢٠٢٦.</p>
+<section class="card tool" id="tool"><div class="card" style="margin:0 0 12px"><b>أموالك</b><div class="row"><input id="cash" type="number" placeholder="نقود وأرصدة بنكية"><input id="gold" type="number" placeholder="قيمة الذهب"></div><div class="row"><input id="silver" type="number" placeholder="قيمة الفضة"><input id="stocks" type="number" placeholder="أسهم واستثمارات"></div><div class="row"><input id="owed" type="number" placeholder="فلوس لك عند ناس"><input id="debts" type="number" placeholder="ديون عليك"></div><p class="hint">الديون اللي عليك بتتخصم من إجمالي أموالك قبل حساب الزكاة.</p></div><div class="card" style="margin:0 0 12px"><b>النصاب (اختياري)</b><div class="row"><input id="goldgram" type="number" placeholder="سعر جرام الذهب اليوم"></div><p class="hint">النصاب = ٨٥ جرام ذهب × سعر الجرام. لو سيبت الخانة فاضية، هنعرض صافي مالك بس من غير ما نقولك زكاة، لأننا مش عارفين النصاب.</p></div><div id="out" class="res" hidden></div></section>
 <section class="content">
 <h2>الجواب في سطر واحد</h2>
 <p><strong>زكاة المال = ٢٫٥٪ × صافي المال الزكوي</strong>، بشرط إن الصافي ده بلغ النصاب (٨٥ جرام ذهب أو ٥٩٥ جرام فضة) وحال عليه الحول، يعني عدّت عليه سنة قمرية وهو فوق النصاب. مثال: صافي ٤٠٠٬٠٠٠ جنيه → الزكاة ١٠٬٠٠٠ جنيه.</p>
@@ -158,10 +159,16 @@
 <script src="../assets/common.js"></script><script>function v(id){var x=parseFloat($(id).value);return isNaN(x)?0:x}
 function run(){var o=$('out');var net=v('cash')+v('gold')+v('silver')+v('stocks')+v('owed')-v('debts');
 if(net<=0){o.hidden=true;return}
-var g=v('goldgram'),nisab=g>0?85*g:0,zakat=net*0.025;
-var status=nisab>0?(net>=nisab?'مالك فوق النصاب، فتجب الزكاة':'مالك أقل من النصاب، فمش واجبة'):'اكتب سعر جرام الذهب عشان نعرف النصاب';
-o.hidden=false;o.innerHTML='<div class="big">'+fmt(zakat)+'</div>'+
+var g=v('goldgram'),nisab=g>0?85*g:0,zakat=net*0.025,hint='<p class="hint">تقديري ومش فتوى — راجع عالم لو حالتك فيها تفاصيل.</p>';
+o.hidden=false;
+if(nisab<=0){o.innerHTML='<div class="big">'+fmt(net)+'</div>'+
+'<p>ده صافي مالك الزكوي (بعد خصم الديون).</p>'+
+'<p>اكتب سعر جرام الذهب فوق عشان نحسب النصاب ونقولك الزكاة واجبة ولا لأ.</p>'+hint;return}
+if(net<nisab){o.innerHTML='<div class="big">مالكش زكاة</div>'+
+'<p>صافي مالك الزكوي: '+fmt(net)+'</p>'+
+'<p>النصاب: '+fmt(nisab)+' — مالك أقل من النصاب، فمش واجبة عليك.</p>'+hint;return}
+o.innerHTML='<div class="big">'+fmt(zakat)+'</div>'+
 '<p>صافي المال الزكوي: '+fmt(net)+'</p>'+
-(nisab>0?'<p>النصاب: '+fmt(nisab)+'</p>':'')+
-'<p>'+status+'</p><p class="hint">تقديري ومش فتوى — راجع عالم لو حالتك فيها تفاصيل.</p>'}
+'<p>النصاب: '+fmt(nisab)+'</p>'+
+'<p>مالك فوق النصاب، فتجب الزكاة.</p>'+hint}
 ['cash','gold','silver','stocks','owed','debts','goldgram'].forEach(function(i){$(i).addEventListener('input',run)});run();</script></body></html>
