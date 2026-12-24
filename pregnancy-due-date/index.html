@@ -82,11 +82,11 @@
 <p><a href="../about/">عن الموقع</a> · <a href="../privacy/">سياسة الخصوصية</a> · <a href="../terms/">الشروط</a> · <a href="../contact/">تواصل معنا</a> · <a href="../stock-images/">صور مرخّصة</a> · <a href="https://t.me/mofido0" rel="noopener">قناتنا على تليجرام</a> · <a href="https://ahmedxkadry.substack.com/" rel="noopener">مقالات على Substack</a></p></div></footer>
 <script src="../assets/common.js"></script><script>function run(){var v=$('lmp').value,o=$('out');if(!v){o.hidden=true;return}
 var l=new Date(v+'T00:00:00');if(isNaN(l)){o.hidden=true;return}
-var edd=new Date(l.getTime()+280*864e5),now=new Date();
-var days=Math.floor((now-l)/864e5);if(days<0||days>300){o.hidden=false;o.innerHTML='<p class="hint">التاريخ ده بعيد عن النهاردة — اكتبي تاريخ أول يوم لآخر دورة.</p>';return}
+var now=new Date();var addDays=function(dt,n){var x=new Date(dt.getTime());x.setDate(x.getDate()+n);return x;};var dayDiff=function(a,b){return Math.round((Date.UTC(b.getFullYear(),b.getMonth(),b.getDate())-Date.UTC(a.getFullYear(),a.getMonth(),a.getDate()))/864e5);};var edd=addDays(l,280);
+var days=dayDiff(l,now);if(days<0||days>300){o.hidden=false;o.innerHTML='<p class="hint">التاريخ ده بعيد عن النهاردة — اكتبي تاريخ أول يوم لآخر دورة.</p>';return}
 var w=Math.floor(days/7),d=days%7;
 var tri=w<13?'الأول':(w<27?'الثاني':'الثالث');
-var left=Math.round((edd-now)/864e5);
+var left=dayDiff(now,edd);
 var pct=Math.max(0,Math.min(100,Math.round(days/280*100)));
 var f=function(dt){return dt.toLocaleDateString('ar-EG',{day:'numeric',month:'long',year:'numeric'})};
 o.hidden=false;o.innerHTML='<div class="big">'+f(edd)+'</div>'+
