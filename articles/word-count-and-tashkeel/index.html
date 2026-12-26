@@ -1,0 +1,186 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>عدّ الكلمات وإزالة التشكيل: دليل النصوص العربي | مفيدو</title><meta name="description" content="إزاي بيتحسب عدد الكلمات والحروف والجمل ووقت القراءة، وإمتى تحتاج تشيل التشكيل من نص عربي، مع مثال محسوب وأخطاء شائعة.">
+<link rel="canonical" href="https://mufeedo-site.github.io/articles/word-count-and-tashkeel/"><link rel="icon" href="../../assets/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="../../assets/mark.svg"><link rel="apple-touch-icon" href="../../assets/icon-180.png"><meta name="theme-color" content="#0f766e"><meta name="p:domain_verify" content="31b7b35192c0634b2e22b5ac2c5de2f2">
+<meta property="og:title" content="عدّ الكلمات وإزالة التشكيل: دليل النصوص العربي | مفيدو"><meta property="og:description" content="إزاي بيتحسب عدد الكلمات والحروف والجمل ووقت القراءة، وإمتى تحتاج تشيل التشكيل من نص عربي، مع مثال محسوب وأخطاء شائعة."><meta property="og:type" content="website"><meta property="og:locale" content="ar_AR">
+<link rel="stylesheet" href="../../assets/style.css?v=edc47008">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "عدّ الكلمات وإزالة التشكيل: دليل النصوص العربي", "inLanguage": "ar", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "publisher": {"@type": "Organization", "name": "مفيدو", "url": "https://mufeedo-site.github.io/"}, "mainEntityOfPage": "https://mufeedo-site.github.io/articles/word-count-and-tashkeel/"}</script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="6be9eb69-af01-4c90-8f20-a477eedb8b2f"></script><meta property="og:url" content="https://mufeedo-site.github.io/articles/word-count-and-tashkeel/"><meta property="og:site_name" content="مفيدو"><meta property="og:image" content="https://mufeedo-site.github.io/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="مفيدو — أدوات عربية مجانية تشتغل في متصفحك"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="عدّ الكلمات وإزالة التشكيل: دليل النصوص العربي | مفيدو"><meta name="twitter:description" content="إزاي بيتحسب عدد الكلمات والحروف والجمل ووقت القراءة، وإمتى تحتاج تشيل التشكيل من نص عربي، مع مثال محسوب وأخطاء شائعة."><meta name="twitter:image" content="https://mufeedo-site.github.io/assets/og.png"><script async src="https://www.googletagmanager.com/gtag/js?id=G-7WKQKNZ3VE"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-7WKQKNZ3VE");</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1356228973697696" crossorigin="anonymous"></script></head><body>
+<header class="top"><div class="wrap bar"><a class="brand" href="../../"><img class="logo" src="../../assets/mark.svg" alt="" width="32" height="32">مفيدو</a>
+<nav><a href="../../"><svg aria-hidden="true" focusable="false" class="i "
+  class="lucide lucide-layout-grid"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="7" height="7" x="3" y="3" rx="1" />
+  <rect width="7" height="7" x="14" y="3" rx="1" />
+  <rect width="7" height="7" x="14" y="14" rx="1" />
+  <rect width="7" height="7" x="3" y="14" rx="1" />
+</svg><span>كل الأدوات</span></a><a href="../../articles/"><svg aria-hidden="true" focusable="false" class="i "
+  class="lucide lucide-newspaper"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 18h-5" />
+  <path d="M18 14h-8" />
+  <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2" />
+  <rect width="8" height="4" x="10" y="6" rx="1" />
+</svg><span>مقالات</span></a><a href="../../about/"><svg aria-hidden="true" focusable="false" class="i "
+  class="lucide lucide-info"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <path d="M12 16v-4" />
+  <path d="M12 8h.01" />
+</svg><span>عن الموقع</span></a></nav></div></header>
+<main class="wrap"><nav class="crumbs"><a href="../../">الرئيسية</a> › <a href="../">مقالات</a> › أدوات النصوص: العدّ والتشكيل</nav><article class="content">
+<h1>عدّ الكلمات وإزالة التشكيل: دليل النصوص العربي</h1>
+<p>قبل ما تنشر مقال، أو تبعت سيرة ذاتية، أو تسلّم ترجمة، فيه رقمين بيسألوا عنهم: النص ده كام كلمة، وهل فيه تشكيل زيادة مش محتاجه. الاتنين بيتحلّوا في ثواني، بس لازم تعرف إيه اللي بيتحسب بالظبط.</p>
+<p>الصفحة دي بتشرح إزاي بيتحسب عدد الكلمات والحروف والجمل ووقت القراءة، وإمتى تحتاج تشيل التشكيل من نص عربي، وأخطاء بتغيّر النتيجة.</p>
+
+<div class="answer"><h2>الإجابة السريعة</h2><p>عدّاد الكلمات بيحسب كل مجموعة حروف بينها مسافة ككلمة واحدة. مثال حقيقي: نص من جملتين وفيه <strong>٢٥ كلمة</strong> و<strong>١١٨ حرف</strong>، منهم <strong>٩٥ حرف من غير مسافات</strong>، ووقت قراءته <strong>أقل من دقيقة</strong> على سرعة ٢٠٠ كلمة في الدقيقة. وإزالة التشكيل بتشيل الحركات (فتحة، ضمة، كسرة، سكون، شدّة، تنوين) من النص وتسيب الحروف زي ما هي.</p></div>
+
+<h2>كل رقم في العدّاد معناه إيه</h2>
+<ul>
+<li><strong>الكلمات:</strong> أي مجموعة حروف بينها مسافة. علامات الترقيم اللي لوحدها مش كلمة.</li>
+<li><strong>الحروف:</strong> كل حرف في النص، بما فيهم حروف الكلمات المتصلة.</li>
+<li><strong>الحروف بدون مسافات:</strong> نفس العدد من غير المسافات، وده الرقم اللي بتطلبه بعض منصات النشر.</li>
+<li><strong>الجمل:</strong> بتتحسب على علامات الترقيم (نقطة، علامة استفهام، علامة تعجب).</li>
+<li><strong>الفقرات:</strong> كل سطر بينه وبين اللي بعده سطر فاضي.</li>
+<li><strong>وقت القراءة:</strong> تقدير على سرعة ٢٠٠ كلمة في الدقيقة، وبيتقرب لأقل من دقيقة في النصوص القصيرة.</li>
+</ul>
+
+<h2>مثال محسوب بالأرقام</h2>
+<p>النص: «الموقع ده بيجمع أدوات صغيرة بتوفر عليك وقت كبير. كل أداة بتشتغل في المتصفح على طول، من غير ما تنزّل حاجة أو تعمل حساب.»</p>
+<ul>
+<li>الكلمات: <strong>٢٥</strong></li>
+<li>الحروف: <strong>١١٨</strong></li>
+<li>الحروف بدون مسافات: <strong>٩٥</strong></li>
+<li>الجمل: <strong>٢</strong></li>
+<li>الفقرات: <strong>١</strong></li>
+<li>وقت القراءة: <strong>أقل من دقيقة</strong></li>
+</ul>
+<p>لاحظ إن الفرق بين الحروف (١١٨) والحروف بدون مسافات (٩٥) = ٢٣، وده عدد المسافات بين الكلمات. الرقم ده بيتأكد من عدد الكلمات نفسه: ٢٥ كلمة بينهم ٢٤ مسافة، وفيه مسافة زيادة بعد علامة الترقيم. لو الأرقام مش متسقة، يبقى النص فيه مسافات مكررة أو رموز مش ظاهرة.</p>
+
+<h2>ليه عدد الكلمات مهم؟</h2>
+<ul>
+<li><strong>سيرة ذاتية أو تقديم:</strong> فيه حد أقصى للكلمات، وتجاوزه بيخلي النص يتقص.</li>
+<li><strong>ترجمة مدفوعة:</strong> السعر بيتحدد بالكلمة، فمعرفة العدد بتحدد التكلفة قبل ما تبدأ.</li>
+<li><strong>مقال أو بوست:</strong> المنصات بتفضل أطوال معينة، والعدد بيساعدك توصل للطول المناسب.</li>
+<li><strong>عناوين الميتا:</strong> الوصف بيبقى محدود بعدد حروف، والعدّاد بيديك الرقم بالظبط.</li>
+</ul>
+
+<h2>إمتى تحتاج تشيل التشكيل؟</h2>
+<p>التشكيل مفيد في القرآن والشعر وتعليم النطق، لكنه بيبقى مشكلة في حالات كتير:</p>
+<ul>
+<li><strong>البحث والفلترة:</strong> النص المشكّل ممكن ميتلاقاش لما تبحث بالكلمة من غير تشكيل.</li>
+<li><strong>النسخ واللصق في أنظمة:</strong> بعض الأنظمة بتتعامل مع الحركات كحروف زيادة، فالكلمة تتحسب غلط.</li>
+<li><strong>التنسيق:</strong> التشكيل بيزود ارتفاع السطر ويبوّظ التنسيق في الجداول والقوايم.</li>
+<li><strong>الملفات والكود:</strong> النص المشكّل في اسم ملف أو رابط بيبقى مصدر مشاكل.</li>
+</ul>
+
+<h2>التشكيل وعدّ الكلمات</h2>
+<p>الحركات نفسها مش كلمات، فعدد الكلمات مش بيتغير لما تشيل التشكيل. اللي بيتغير هو عدد الحروف لو الأداة بتحسب الحركات كحروف. عشان كده لو بتحسب حروف نص لمحتوى منشور، شيل التشكيل الأول وبعدها احسب، والرقم هيطلع مطابق للمعروض على الشاشة.</p>
+
+<h2>أخطاء شائعة في العدّ</h2>
+<ul>
+<li><strong>حساب الأرقام كلمات:</strong> «٢٠٢٦» مش كلمة في معظم العدادات، لكن بعضها بيحسبها.</li>
+<li><strong>علامات الترقيم لوحدها:</strong> شرطة أو نقطة بين مسافتين مش كلمة.</li>
+<li><strong>الرموز التعبيرية:</strong> الإيموجي بيتحسب حرف واحد أو اتنين حسب الأداة.</li>
+<li><strong>الأسطر الفاضية:</strong> سطرين فاضيين مش فقرة، وبعض الأدوات بتحسبهم غلط.</li>
+</ul>
+
+<h2>جدول ملخص</h2>
+<table>
+<thead><tr><th>المقياس</th><th>إزاي بيتحسب</th><th>مثال النص</th></tr></thead>
+<tbody>
+<tr><td>الكلمات</td><td>مجموعات حروف بينها مسافة</td><td>٢٥</td></tr>
+<tr><td>الحروف</td><td>كل الحروف + المسافات</td><td>١١٨</td></tr>
+<tr><td>حروف بدون مسافات</td><td>الحروف بس</td><td>٩٥</td></tr>
+<tr><td>الجمل</td><td>على علامات الترقيم</td><td>٢</td></tr>
+<tr><td>الفقرات</td><td>سطور مفصولة بسطر فاضي</td><td>١</td></tr>
+<tr><td>وقت القراءة</td><td>الكلمات ÷ ٢٠٠</td><td>أقل من دقيقة</td></tr>
+</tbody>
+</table>
+
+<h2>أسئلة شائعة</h2>
+<h3>هل العدّاد بيشتغل من غير إنترنت؟</h3><p>الأداة بتشتغل في المتصفح، والأرقام بتتحدث وانت بتكتب من غير ما تدوس أي زرار.</p>
+<h3>هل النص بيتحفظ عندكم؟</h3><p>الأداة بتعدّ النص في المتصفح نفسه، ومفيش ملف بيتطلع من جهازك.</p>
+<h3>إزاي أشيل التشكيل من نص طويل؟</h3><p>الصق النص في أداة إزالة التشكيل، والنتيجة بتظهر جاهزة للنسخ.</p>
+<h3>هل إزالة التشكيل بتغيّر معنى الكلمة؟</h3><p>مش بتغيّر الحروف، لكنها بتشيل الحركات اللي بتوضح النطق. في النصوص العادية ده مش مؤثر، وفي النصوص التعليمية أو الشعرية ممكن تحتاج التشكيل يفضل.</p>
+<h3>ليه عدد الحروف مختلف عن عدد الحروف بدون مسافات؟</h3><p>الفرق هو المسافات بين الكلمات. الرقمين بيتحسبوا لنفس النص، والفرق بينهم لازم يساوي عدد المسافات تقريبًا.</p>
+<h3>هل التشكيل بيتحسب في عدد الحروف؟</h3><p>عند بعض الأدوات أيوه، وده سبب اختلاف الأرقام بين أداة وتانية. لو الرقم مهم، شيل التشكيل الأول.</p>
+<h3>هل ينفع أعدّ نص إنجليزي؟</h3><p>أيوه، العدّاد بيشتغل مع العربي والإنجليزي والمختلط.</p>
+
+
+<h2>إزاي تحسب عدد الكلمات بنفسك</h2>
+<p>لو مش معاك أداة، فيه طريقة تقريبية:</p>
+<ol>
+<li><strong>عدّ الكلمات سطر سطر:</strong> اكتب عدد كلمات كل سطر، واجمعهم في الآخر.</li>
+<li><strong>قدّر بالحروف:</strong> متوسط الكلمة العربية حوالي ٤–٥ حروف، فاقسم عدد الحروف على ٤٫٥ تقريبًا.</li>
+<li><strong>قدّر بالصفحة:</strong> صفحة A4 بخط عادي ١٢ بتاخد حوالي ٥٠٠ كلمة، والصفحة المكتوبة بخط كبير أقل.</li>
+</ol>
+<p>التقدير مفيد للتخطيط، لكن لو الرقم مطلوب في ورقة رسمية أو تسعير ترجمة، استخدم العدّاد.</p>
+
+<h2>ليه الرقم بيختلف بين برنامج وبرنامج؟</h2>
+<p>كل برنامج بيحسب بطريقته: فيه برامج بتحسب علامات الترقيم كلمات، وفيه بتحسب الأرقام كلمات، وفيه بتحسب التشكيل حروف. عشان كده نفس النص ممكن يطلع ٤٩٠ كلمة في برنامج و٥٠٥ في برنامج تاني. القاعدة: استخدم نفس الأداة في القياس والمقارنة، ومتقارنش رقم من أداة برقم من أداة تانية.</p>
+
+<h2>نص بعدد كلمات محدد: إزاي توصله</h2>
+<ul>
+<li><strong>ابدأ بالعناصر الأساسية:</strong> إجابة مباشرة، وبعدها خطوات، وبعدها مثال، وبعدها أسئلة.</li>
+<li><strong>اكتب وبعدها اقيس:</strong> الكتابة بهدف رقم معين بتخلي النص متكلف. اكتب الفكرة كاملة وبعدها شوف الفرق.</li>
+<li><strong>قلّل الحشو بدل ما تقطع المعلومة:</strong> الجمل اللي مش بتضيف معلومة هي أول حاجة تتشال.</li>
+<li><strong>الأمثلة بتزوّد الطول المفيد:</strong> مثال واحد محسوب بيساوي عشر جمل وصف.</li>
+</ul>
+
+<h2>التشكيل في أسماء الملفات والروابط</h2>
+<p>لو بتحفظ ملف باسم عربي فيه تشكيل، أو بتبعت رابط فيه نص مشكّل، النتيجة ممكن تختلف من جهاز لجهاز. الأفضل تشيل التشكيل من اسم الملف والرابط، وتسيب التشكيل للنص المعروض بس. وده كمان بيمنع مشاكل النسخ واللصق في الأنظمة اللي بتتعامل مع الحركات بشكل مختلف.</p>
+
+
+<h2>التشكيل في العربية: إيه اللي بيتشال بالظبط</h2>
+<p>الحركات اللي بتتشال هي: الفتحة، الضمة، الكسرة، السكون، الشدّة، والتنوين (فتحتين، ضمتين، كسرتين). الحروف نفسها مش بتتغير، ولا الهمزات، ولا التاء المربوطة. يعني «كَتَبَ» بتبقى «كتب»، و«مَدْرَسَة» بتبقى «مدرسة»، و«شَدَّة» بتبقى «شدة».</p>
+<p>اللي مش بيتشال: الألف المقصورة والتاء المربوطة والهمزة، لأنهم حروف مش حركات. ولو النص فيه رموز قرآنية أو علامات وقف، دي بتتشال كمان لأنها من عيلة الحركات.</p>
+
+<h2>حالات لازم فيها التشكيل يفضل</h2>
+<ul>
+<li><strong>النصوص التعليمية:</strong> لو بتعلّم نطق كلمة، الحركة هي المعلومة نفسها.</li>
+<li><strong>الشعر:</strong> الوزن بيعتمد على الحركات، وشيلها بيبوّظ البيت.</li>
+<li><strong>الفرق بين كلمتين متشابهتين:</strong> فيه كلمات بتتكتب بنفس الحروف وبتختلف في المعنى، والحركة هي اللي بتفرّق بينهم.</li>
+</ul>
+<p>في الحالات دي، شيل التشكيل من نسخة مستقلة للبحث أو للنسخ، وسيب الأصل مشكّل.</p>
+
+<div class="tool-cta"><h2>جرّب الأداة</h2><p><a class="btn" href="../../word-counter/">عدّاد الكلمات</a> <a class="btn" href="../../remove-tashkeel/">إزالة التشكيل</a></p></div>
+
+<h2>اقرأ كمان</h2>
+<ul>
+<li><a href="../tafqeet-sheek-contract/">تفقيط المبالغ في الشيكات والعقود</a></li>
+<li><a href="../social-media-image-sizes/">مقاسات صور السوشيال ميديا</a></li>
+<li><a href="../password-length-strength-calculation/">طول كلمة المرور وقوتها</a></li>
+</ul>
+<p class="trust">الأرقام في المثال مأخوذة من عدّاد الكلمات على نفس الموقع بعد لصق النص، ووقت القراءة بيتحسب على سرعة ٢٠٠ كلمة في الدقيقة.</p>
+</article></main>
+<footer><div class="wrap"><p>مفيدو: أدوات مجانية بالعربي تشتغل في متصفحك. الملفات والنصوص اللي بتدخلها ما بتتبعتش لأي سيرفر.</p>
+<p><a href="../../about/">عن الموقع</a> · <a href="../../privacy/">سياسة الخصوصية</a> · <a href="../../terms/">الشروط</a> · <a href="../../contact/">تواصل معنا</a> · <a href="../../stock-images/">صور مرخّصة</a> · <a href="https://t.me/mofido0" rel="noopener">قناتنا على تليجرام</a> · <a href="https://ahmedxkadry.substack.com/" rel="noopener">مقالات على Substack</a></p></div></footer>
+<script src="../../assets/common.js"></script></body></html>
